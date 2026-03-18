@@ -1,0 +1,15 @@
+C:\repositorio\CSharp\bin\Debug\net8.0\CSharp.exe
+C:\repositorio\CSharp\bin\Debug\net8.0\CSharp.deps.json
+C:\repositorio\CSharp\bin\Debug\net8.0\CSharp.runtimeconfig.json
+C:\repositorio\CSharp\bin\Debug\net8.0\CSharp.dll
+C:\repositorio\CSharp\bin\Debug\net8.0\CSharp.pdb
+C:\repositorio\CSharp\obj\Debug\net8.0\CSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\repositorio\CSharp\obj\Debug\net8.0\CSharp.AssemblyInfoInputs.cache
+C:\repositorio\CSharp\obj\Debug\net8.0\CSharp.AssemblyInfo.cs
+C:\repositorio\CSharp\obj\Debug\net8.0\CSharp.csproj.CoreCompileInputs.cache
+C:\repositorio\CSharp\obj\Debug\net8.0\CSharp.sourcelink.json
+C:\repositorio\CSharp\obj\Debug\net8.0\CSharp.dll
+C:\repositorio\CSharp\obj\Debug\net8.0\refint\CSharp.dll
+C:\repositorio\CSharp\obj\Debug\net8.0\CSharp.pdb
+C:\repositorio\CSharp\obj\Debug\net8.0\CSharp.genruntimeconfig.cache
+C:\repositorio\CSharp\obj\Debug\net8.0\ref\CSharp.dll
